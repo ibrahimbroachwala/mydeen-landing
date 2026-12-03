@@ -38,6 +38,7 @@ sh assets/build-assets.sh
 It reads the My Deen app repo (`~/Projects/MyDeen`, or set `MYDEEN_REPO`) and needs Google Chrome, `cwebp`/`dwebp` (`brew install webp`), `sips`, and `pyftsubset` (`pip install fonttools brotli`) for the fonts:
 
 - `assets/shots/` are the store slides, `store/screenshots_v3/png/01-namaz.png` to `10-pro.png`, at 660x1434 WebP.
+- `assets/screens/` are the bare app screens (no caption, frame or floating card) inside the CSS `.device` frames in the hero and Set sail. Render them again with `sh assets/render-screens.sh` (needs Chrome and `cwebp`). The floating cards on top are plain HTML in `index.html`.
 - `assets/icon-512.png`, `apple-touch-icon.png`, `favicon-48.png` and `icon-192.webp` come from `assets/icons/ios_icon.png`.
 - `assets/ships/<id>.webp` are 17 of the 28 ships from `assets/images/ships/<id>/side*.webp`. The app's ship art is greyscale with a mask per zone, so `tools/render-ships.html` paints each one in headless Chrome with a loadout from the app's palette (`lib/pages/shipyard/fleet_catalog.dart`). `tryon_*.webp` keep the Royal dhow's greyscale art and its hull, sail and flag masks for the page's try-on swatches, which paint them the same way in the browser.
 - `assets/fonts/prompt-{400,500,600,700}.woff2` are Latin subsets of the app's Prompt fonts, so the page makes no Google Fonts call.
