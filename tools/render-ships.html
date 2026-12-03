@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Render ships</title>
+<!--
+  Used by assets/build-assets.sh: served from a temp folder that holds
+  <id>/{base,hull,sail,flag}.png (cropped side views) and ships.json
+  ({id: "hull sail flag"} colours). Paints each ship the way the app does
+  (lib/pages/shipyard/widgets/ship_art.dart: greyscale art, each zone's mask
+  multiplied by its colour) and writes the PNG data URLs into <pre id="out">,
+  which Chrome's --dump-dom prints.
+-->
+</head>
+<body>
+<pre id="out"></pre>
+<script>
+function load(src) {
+  return new Promise(function (ok) { var im = new Image(); im.onload = function () { ok(im); }; im.onerror = function () { ok(null); }; im.src = src; });
+}
+function paint(ims, colors) {
+  var w = ims[0].naturalWidth, h = ims[0].naturalHeight;
+  var c = document.createElement('canvas'); c.width = w; c.height = h;
+  var g = c.getContext('2d');
+  g.drawImage(ims[0], 0, 0);
+  ims.slice(1).forEach(function (mask, i) {
+    if (!mask) return;
+    var z = document.createElement('canvas'); z.width = w; z.height = h;
+    var k = z.getContext('2d');
+    k.drawImage(mask, 0, 0, w, h);
+    k.globalCompositeOperation = 'multiply'; k.fillStyle = colors[i]; k.fillRect(0, 0, w, h);
+    k.globalCompositeOperation = 'destination-in'; k.drawImage(mask, 0, 0, w, h);
+    g.drawImage(z, 0, 0);
+  });
+  return c.toDataURL('image/png');
+}
+fetch('ships.json').then(function (r) { return r.json(); }).then(function (ships) {
+  return Promise.all(Object.keys(ships).map(function (id) {
+    return Promise.all(['base', 'hull', 'sail', 'flag'].map(function (l) { return load(id + '/' + l + '.png'); }))
+      .then(function (ims) { return id + ' ' + paint(ims, ships[id].split(' ')); });
+  }));
+}).then(function (lines) {
+  document.getElementById('out').textContent = lines.join('\n');
+});
+</script>
+</body>
+</html>

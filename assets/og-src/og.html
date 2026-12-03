@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>My Deen OG card</title>
+<style>
+  @font-face { font-family: Prompt; font-weight: 500; src: url(../fonts/prompt-500.woff2) format("woff2"); }
+  @font-face { font-family: Prompt; font-weight: 700; src: url(../fonts/prompt-700.woff2) format("woff2"); }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: Prompt, sans-serif; color: #fff; position: relative;
+    background: linear-gradient(180deg, #1F7FAE 0%, #5BC2F0 48%, #CDEBFA 62%, #48B3D6 63%, #2D90B5 80%, #17475A 100%);
+  }
+  .sun { position: absolute; left: 610px; top: 120px; width: 110px; height: 110px; border-radius: 50%; background: #FFF4CC; box-shadow: 0 0 120px 50px rgba(255, 220, 140, .55); }
+  .waves { position: absolute; left: 0; right: 0; bottom: 0; height: 250px; }
+  .copy { position: absolute; left: 80px; top: 92px; width: 600px; }
+  .brand { display: flex; align-items: center; gap: 18px; font-weight: 700; font-size: 34px; }
+  .brand img { width: 76px; height: 76px; border-radius: 18px; box-shadow: 0 10px 24px rgba(10, 40, 60, .3); }
+  h1 { font-size: 84px; white-space: nowrap; line-height: 1; margin: 40px 0 18px; letter-spacing: -1px; text-shadow: 0 4px 24px rgba(10, 50, 70, .25); }
+  h1 em { font-style: normal; color: #FFB302; }
+  p { width: 520px; text-wrap: balance; font-weight: 500; font-size: 28px; line-height: 1.35; margin: 0; color: #F5F2EA; text-shadow: 0 2px 12px rgba(10, 50, 70, .35); }
+  .phone { position: absolute; right: 90px; top: 46px; width: 300px; transform: rotate(4deg); filter: drop-shadow(0 30px 40px rgba(10, 40, 60, .45)); }
+  .phone img { width: 100%; display: block; border-radius: 26px; }
+  .ship { position: absolute; left: 560px; bottom: 36px; width: 210px; }
+</style>
+</head>
+<body>
+  <div class="sun"></div>
+  <svg class="waves" viewBox="0 0 1200 250" preserveAspectRatio="none">
+    <path d="M0 60 Q150 30 300 60 T600 60 T900 60 T1200 60 V250 H0Z" fill="#2D90B5" opacity=".85"/>
+    <path d="M0 120 Q150 90 300 120 T600 120 T900 120 T1200 120 V250 H0Z" fill="#17475A" opacity=".7"/>
+  </svg>
+  <img class="ship" src="../ships/baghlah.webp" alt="">
+  <div class="copy">
+    <div class="brand"><img src="../icon-512.png" alt="">My Deen</div>
+    <h1>Never miss <em>a day</em></h1>
+    <p>Namaz tracker, prayer times, Qaza and Amal Points. Build a fleet and set sail.</p>
+  </div>
+  <div class="phone"><img src="../shots/01-namaz.webp" alt=""></div>
+</body>
+</html>
