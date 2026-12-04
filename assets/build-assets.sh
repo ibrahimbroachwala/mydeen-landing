@@ -5,7 +5,7 @@
 #   sh assets/build-assets.sh
 #
 # Requires: Google Chrome, cwebp (brew install webp), sips (macOS built-in),
-# python3, and for the fonts step pyftsubset (pip install fonttools brotli).
+# ffmpeg, python3, and for the fonts step pyftsubset (pip install fonttools brotli).
 set -e
 cd "$(dirname "$0")/.."
 
@@ -26,10 +26,11 @@ for f in "$STORE"/png/[0-9][0-9]-*.png; do
 done
 
 # 2. App icon: 512 source, favicon, touch icon, a small webp for the header.
-cp "$APP/assets/icons/ios_icon.png" assets/icon-512.png
+sips -Z 512 "$APP/assets/icons/ios_icon.png" --out assets/icon-512.png >/dev/null
 cp assets/icon-512.png assets/apple-touch-icon.png && sips -Z 180 assets/apple-touch-icon.png >/dev/null
 cp assets/icon-512.png assets/favicon-48.png && sips -Z 48 assets/favicon-48.png >/dev/null
-cwebp -q 88 -m 6 -resize 192 192 assets/icon-512.png -o assets/icon-192.webp >/dev/null 2>&1
+cwebp -q 90 -m 6 -sharp_yuv -resize 192 192 assets/icon-512.png -o assets/icon-192.webp >/dev/null 2>&1
+cp assets/favicon-48.png favicon.ico
 
 # 3. Ship art. The app's ship art is greyscale with a mask per zone (hull,
 #    sail, flag) that the app tints at runtime. Each fleet ship's side view is
@@ -97,20 +98,35 @@ print("ships painted:", n)
 assert n, "no ships rendered"
 PY
 
-# 4. Prompt 400/500/600/700, Latin subset, vendored as woff2 so the page makes
-#    no Google Fonts call.
+# 4. Nunito 400-800 (the app's font), Latin subset, vendored as woff2 so the
+#    page makes no Google Fonts call.
 if command -v pyftsubset >/dev/null 2>&1; then
   mkdir -p assets/fonts
-  for w in Regular:400 Medium:500 SemiBold:600 Bold:700; do
-    pyftsubset "$APP/assets/fonts/Prompt-${w%%:*}.ttf" --flavor=woff2 \
+  for w in Regular:400 Medium:500 SemiBold:600 Bold:700 ExtraBold:800; do
+    pyftsubset "$APP/assets/fonts/Nunito-${w%%:*}.ttf" --flavor=woff2 \
       --unicodes="U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2190-2193,U+20AC,U+2122,U+2212,U+2215" \
-      --layout-features='*' --output-file="assets/fonts/prompt-${w##*:}.woff2"
+      --layout-features='*' --output-file="assets/fonts/nunito-${w##*:}.woff2"
   done
+  cp "$APP/assets/fonts/OFL-Nunito.txt" assets/fonts/
 else
   echo "pyftsubset not found: fonts left as they are"
 fi
 
-# 5. Open Graph card, rendered from assets/og-src/og.html at 1200x630. The site
+# 5. Header video (the store's 21:9 loop), silent, 1600 px wide, and the
+#    walnut mosque backdrop from the app's home header.
+mkdir -p assets/video
+VID="$APP/store/creative_assets/out/header_21x9_3840x1646_silent.mp4"
+if command -v ffmpeg >/dev/null 2>&1 && [ -f "$VID" ]; then
+  ffmpeg -loglevel error -y -i "$VID" -an -vf "scale=1600:-2,fps=30" -c:v libx264 -profile:v high -pix_fmt yuv420p -crf 29 -preset slow -movflags +faststart assets/video/sail.mp4
+  ffmpeg -loglevel error -y -i "$VID" -an -vf "scale=1600:-2,fps=30" -c:v libvpx-vp9 -b:v 0 -crf 40 -row-mt 1 assets/video/sail.webm
+  ffmpeg -loglevel error -y -ss 9.9 -i "$VID" -frames:v 1 -vf "scale=1600:-2" "$TMP/poster.png"
+  cwebp -q 76 -m 6 "$TMP/poster.png" -o assets/video/sail-poster.webp >/dev/null 2>&1
+else
+  echo "ffmpeg or header video not found: video left as it is"
+fi
+cwebp -q 72 -m 6 -resize 1600 0 "$APP/assets/images/png/home_bg_walnut.png" -o assets/mosque.webp >/dev/null 2>&1
+
+# 6. Open Graph card, rendered from assets/og-src/og.html at 1200x630. The site
 #    is served locally so the card can load the fonts, icon and shots.
 python3 -m http.server 8777 >/dev/null 2>&1 &
 SERVER=$!

@@ -1,21 +1,16 @@
-/* Legal and support pages: My Deen teal and gold on cream. Dark ("night sea")
-   follows the toggle on the home page, saved in localStorage "mydeen.theme". */
-@font-face { font-family: Prompt; font-weight: 400; font-display: swap; src: url(/assets/fonts/prompt-400.woff2) format("woff2"); }
-@font-face { font-family: Prompt; font-weight: 600; font-display: swap; src: url(/assets/fonts/prompt-600.woff2) format("woff2"); }
-@font-face { font-family: Prompt; font-weight: 700; font-display: swap; src: url(/assets/fonts/prompt-700.woff2) format("woff2"); }
+/* Legal and support pages: the app's sand and walnut theme. */
+@font-face { font-family: Nunito; font-weight: 500; font-display: swap; src: url(/assets/fonts/nunito-500.woff2) format("woff2"); }
+@font-face { font-family: Nunito; font-weight: 700; font-display: swap; src: url(/assets/fonts/nunito-700.woff2) format("woff2"); }
+@font-face { font-family: Nunito; font-weight: 800; font-display: swap; src: url(/assets/fonts/nunito-800.woff2) format("woff2"); }
 :root {
-  --primary: #2D90B5; --primary-dark: #17475A; --primary-light: #68CFF6; --gold: #FFB302;
-  --bg: #F5F2EA; --surface: #FFFFFF; --text: #1B2A31; --muted: #4E6470; --line: #E2DCCD; --head: #17475A; --link: #1F7499;
+  --primary: #8A5A33; --primary-dark: #3B2A1C; --gold: #C8891E;
+  --bg: #F3E9D7; --surface: #FFFBF3; --text: #3B2A1C; --muted: #65543F; --line: #E6D6B8; --head: #3B2A1C; --link: #6E4524;
   color-scheme: light;
 }
-:root[data-theme="dark"] {
-  --bg: #0B2430; --surface: #112F3D; --text: #DCEAF0; --muted: #9DB7C2; --line: #1E4556; --head: #FFFFFF; --link: #68CFF6;
-  color-scheme: dark;
-}
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 400 16px/1.7 Prompt, system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 500 16px/1.7 Nunito, system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-text-size-adjust: 100%; }
 .bar { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
-  background: linear-gradient(90deg, var(--primary-dark), var(--primary)); padding: 10px 16px; padding-top: calc(env(safe-area-inset-top) + 10px); box-shadow: 0 6px 20px -10px rgba(18, 49, 61, .5); }
+  background: linear-gradient(90deg, #2B1D11, #5A3F29); padding: 10px 16px; padding-top: calc(env(safe-area-inset-top) + 10px); box-shadow: 0 6px 20px -10px rgba(59, 42, 28, .5); }
 .bar .home { display: inline-flex; align-items: center; gap: 10px; color: #fff; font-weight: 700; font-size: 20px; text-decoration: none; }
 .bar img { border-radius: 9px; }
 .bar nav { display: flex; gap: 4px; }
@@ -23,12 +18,12 @@ body { margin: 0; background: var(--bg); color: var(--text); font: 400 16px/1.7 
 .bar nav a:hover { opacity: 1; background: rgba(255, 255, 255, .14); }
 .doc { max-width: 760px; margin: 24px auto; padding: 28px 20px 48px; overflow-wrap: anywhere; background: var(--surface); border-radius: 20px; border: 1px solid var(--line); }
 @media (max-width: 800px) { .doc { margin: 0 auto; border-radius: 0; border: 0; } }
-h1, h2, h3 { color: var(--head); line-height: 1.2; text-wrap: balance; font-weight: 700; }
+h1, h2, h3 { color: var(--head); line-height: 1.2; text-wrap: balance; font-weight: 800; }
 h1 { font-size: clamp(28px, 6vw, 38px); margin: 0 0 12px; }
 h1::after { content: ""; display: block; width: 56px; height: 4px; border-radius: 4px; background: var(--gold); margin-top: 14px; }
 h2 { font-size: 22px; margin: 36px 0 8px; }
-h3 { font-size: 18px; margin: 24px 0 6px; font-weight: 600; }
-strong { color: var(--head); font-weight: 600; }
+h3 { font-size: 18px; margin: 24px 0 6px; font-weight: 700; }
+strong { color: var(--head); font-weight: 800; }
 a { color: var(--link); }
 a:hover { color: var(--primary); }
 code { background: var(--bg); padding: 1px 6px; border-radius: 6px; font-size: .9em; }
