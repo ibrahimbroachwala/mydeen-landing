@@ -1,4 +1,4 @@
-/* Legal and support pages: the app's sand and walnut theme. */
+/* Legal and support pages: the app's chunky sand and walnut look. */
 @font-face { font-family: Nunito; font-weight: 500; font-display: swap; src: url(/assets/fonts/nunito-500.woff2) format("woff2"); }
 @font-face { font-family: Nunito; font-weight: 700; font-display: swap; src: url(/assets/fonts/nunito-700.woff2) format("woff2"); }
 @font-face { font-family: Nunito; font-weight: 800; font-display: swap; src: url(/assets/fonts/nunito-800.woff2) format("woff2"); }
@@ -10,17 +10,18 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 500 16px/1.7 Nunito, system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-text-size-adjust: 100%; }
 .bar { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
-  background: linear-gradient(90deg, #2B1D11, #5A3F29); padding: 10px 16px; padding-top: calc(env(safe-area-inset-top) + 10px); box-shadow: 0 6px 20px -10px rgba(59, 42, 28, .5); }
-.bar .home { display: inline-flex; align-items: center; gap: 10px; color: #fff; font-weight: 700; font-size: 20px; text-decoration: none; }
-.bar img { border-radius: 9px; }
-.bar nav { display: flex; gap: 4px; }
-.bar nav a { color: #fff; opacity: .85; text-decoration: none; font-size: 14px; padding: 6px 10px; border-radius: 999px; }
-.bar nav a:hover { opacity: 1; background: rgba(255, 255, 255, .14); }
-.doc { max-width: 760px; margin: 24px auto; padding: 28px 20px 48px; overflow-wrap: anywhere; background: var(--surface); border-radius: 20px; border: 1px solid var(--line); }
-@media (max-width: 800px) { .doc { margin: 0 auto; border-radius: 0; border: 0; } }
+  background: var(--surface); padding: 10px 16px 11px; padding-top: calc(env(safe-area-inset-top) + 10px); border-bottom: 2px solid var(--line); box-shadow: 0 3px 0 #D6C29E; }
+.bar .home { display: inline-flex; align-items: center; gap: 10px; color: var(--head); font-weight: 800; font-size: 20px; text-decoration: none; }
+.bar img { border-radius: 11px; box-shadow: 0 0 0 2px var(--line), 0 3px 0 2px #D6C29E; }
+.bar nav { display: flex; gap: 6px; }
+.bar nav a { color: var(--head); text-decoration: none; font-size: 14px; font-weight: 700; padding: 4px 11px; border-radius: 12px; border: 2px solid var(--line); box-shadow: 0 3px 0 #D6C29E; }
+.bar nav a:hover { background: var(--bg); }
+.bar nav a:active { transform: translateY(3px); box-shadow: none; }
+.doc { max-width: 760px; margin: 28px auto; padding: 28px 24px 48px; overflow-wrap: anywhere; background: var(--surface); border-radius: 24px; border: 2px solid var(--line); box-shadow: 0 5px 0 #D6C29E; }
+@media (max-width: 800px) { .doc { margin: 0 auto; border-radius: 0; border: 0; box-shadow: none; padding-inline: 20px; } }
 h1, h2, h3 { color: var(--head); line-height: 1.2; text-wrap: balance; font-weight: 800; }
 h1 { font-size: clamp(28px, 6vw, 38px); margin: 0 0 12px; }
-h1::after { content: ""; display: block; width: 56px; height: 4px; border-radius: 4px; background: var(--gold); margin-top: 14px; }
+h1::after { content: ""; display: block; width: 56px; height: 6px; border-radius: 6px; background: #FFB302; box-shadow: 0 3px 0 #B37A00; margin-top: 14px; }
 h2 { font-size: 22px; margin: 36px 0 8px; }
 h3 { font-size: 18px; margin: 24px 0 6px; font-weight: 700; }
 strong { color: var(--head); font-weight: 800; }
@@ -31,7 +32,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
 ul, ol { padding-left: 22px; }
 li { margin: 4px 0; }
 li::marker { color: var(--primary); }
-.table { overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: 12px; }
+.table { overflow-x: auto; margin: 16px 0; border: 2px solid var(--line); border-radius: 16px; box-shadow: 0 4px 0 #D6C29E; }
 table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 th, td { text-align: left; vertical-align: top; padding: 8px 12px; border-bottom: 1px solid var(--line); }
 th { background: var(--bg); color: var(--head); }

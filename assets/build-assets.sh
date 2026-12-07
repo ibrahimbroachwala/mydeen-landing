@@ -10,7 +10,7 @@ set -e
 cd "$(dirname "$0")/.."
 
 APP="${MYDEEN_REPO:-$HOME/Projects/MyDeen}"
-STORE="$APP/store/screenshots_v3"
+STORE="$APP/store/screenshots_v4"
 SHIPS="$APP/assets/images/ships"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
@@ -115,7 +115,7 @@ fi
 # 5. Header video (the store's 21:9 loop), silent, 1600 px wide, and the
 #    walnut mosque backdrop from the app's home header.
 mkdir -p assets/video
-VID="$APP/store/creative_assets/out/header_21x9_3840x1646_silent.mp4"
+VID="$APP/store/creative_assets/out/header_21x9_3840x1646.mp4"
 if command -v ffmpeg >/dev/null 2>&1 && [ -f "$VID" ]; then
   ffmpeg -loglevel error -y -i "$VID" -an -vf "scale=1600:-2,fps=30" -c:v libx264 -profile:v high -pix_fmt yuv420p -crf 29 -preset slow -movflags +faststart assets/video/sail.mp4
   ffmpeg -loglevel error -y -i "$VID" -an -vf "scale=1600:-2,fps=30" -c:v libvpx-vp9 -b:v 0 -crf 40 -row-mt 1 assets/video/sail.webm

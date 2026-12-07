@@ -7,35 +7,31 @@
   @font-face { font-family: Nunito; font-weight: 600; src: url(../fonts/nunito-600.woff2) format("woff2"); }
   @font-face { font-family: Nunito; font-weight: 800; src: url(../fonts/nunito-800.woff2) format("woff2"); }
   html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
-  body { font-family: Nunito, sans-serif; color: #3B2A1C; position: relative; background: linear-gradient(180deg, #FCF8EF, #F6ECD8 55%, #EDD9B3); }
-  .sun { position: absolute; left: 650px; top: 80px; width: 96px; height: 96px; border-radius: 50%; background: #FFD98A; box-shadow: 0 0 110px 50px rgba(255, 198, 92, .45); }
-  .land { position: absolute; left: 0; bottom: 0; width: 1200px; height: 230px; }
-  .copy { position: absolute; left: 76px; top: 70px; width: 640px; }
+  body { font-family: Nunito, sans-serif; color: #FFFBF3; position: relative; background: #3B2A1C url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2256%22%20height%3D%2256%22%20viewBox%3D%220%200%2056%2056%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFBF3%22%20stroke-opacity%3D%220.08%22%20stroke-width%3D%221.3%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22/%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22%20transform%3D%22rotate%2845%2028%2028%29%22/%3E%3Cpath%20d%3D%22M0%200L17%2017M56%200L39%2017M0%2056L17%2039M56%2056L39%2039%22/%3E%3Cpath%20d%3D%22M28%200V12.4M28%2056V43.6M0%2028H12.4M56%2028H43.6%22/%3E%3C/g%3E%3C/svg%3E") 0 0 / 56px 56px; }
+  .arch { position: absolute; right: 40px; top: 18px; width: 400px; height: 660px; }
+  .sea { position: absolute; left: 0; bottom: 0; width: 1200px; height: 74px; }
+  .copy { position: absolute; left: 76px; top: 62px; width: 680px; }
   .brand { display: flex; align-items: center; gap: 18px; font-weight: 800; font-size: 34px; }
-  .brand img { width: 78px; height: 78px; border-radius: 20px; box-shadow: 0 0 0 1px #E6D6B8, 0 12px 24px -8px rgba(59, 42, 28, .4); }
-  h1 { font-size: 90px; font-weight: 800; white-space: nowrap; line-height: 1; margin: 36px 0 16px; letter-spacing: -2.5px; }
-  h1 em { font-style: normal; background: linear-gradient(90deg, #5A3B22, #A9733E); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  p { width: 540px; text-wrap: balance; font-weight: 600; font-size: 29px; line-height: 1.35; margin: 0; color: #65543F; }
-  .device { position: absolute; right: 96px; top: 52px; width: 290px; padding: 7px; border-radius: 50px; background: #0E0E0F; transform: rotate(4deg); box-shadow: 0 0 0 1.5px #D8D4CC, 0 0 0 3px #8F8A82, 0 40px 60px -16px rgba(59, 42, 28, .55); }
-  .device img { width: 100%; display: block; border-radius: 43px; }
-  .ship { position: absolute; left: 520px; bottom: 30px; width: 220px; filter: drop-shadow(0 10px 8px rgba(25, 20, 10, .28)); }
+  .brand img { width: 78px; height: 78px; border-radius: 22px; box-shadow: 0 0 0 3px #E6D6B8, 0 6px 0 3px #1F150C; }
+  h1 { font-size: 86px; font-weight: 800; line-height: 1.04; margin: 42px 0 30px; letter-spacing: -2.5px; }
+  h1 em { display: table; font-style: normal; margin-top: 8px; padding: 0 28px 8px; border-radius: 26px; background: #FFB302; color: #3B2A1C; box-shadow: 0 9px 0 #B37A00; transform: rotate(-2deg); }
+  p { width: 520px; text-wrap: balance; font-weight: 600; font-size: 28px; line-height: 1.35; margin: 0; color: #E6D5B5; }
+  .device { position: absolute; right: 95px; top: 60px; width: 276px; padding: 8px; border-radius: 48px; background: #120D09; transform: rotate(4deg); box-shadow: 0 0 0 2px #4A3523, 0 9px 0 2px #1F150C, 0 40px 60px -16px rgba(0, 0, 0, .6); }
+  .device img { width: 100%; display: block; border-radius: 41px; }
+  .mascot { position: absolute; left: 610px; bottom: 34px; width: 140px; height: 140px; filter: drop-shadow(0 8px 8px rgba(0, 0, 0, .35)); }
+  .speech { position: absolute; left: 596px; bottom: 184px; margin: 0; width: auto; padding: 8px 20px 11px; border-radius: 22px; background: #FFFBF3; color: #3B2A1C; font-weight: 800; font-size: 26px; box-shadow: 0 6px 0 #D6C29E; }
 </style>
 </head>
 <body>
-  <div class="sun"></div>
-  <svg class="land" viewBox="0 0 1200 230" preserveAspectRatio="none">
-    <path fill="#E3C99B" d="M0 96 C140 40 270 38 420 82 C560 122 690 30 880 38 C1030 44 1120 84 1200 70 V230 H0Z"/>
-    <path fill="#D3AF77" d="M0 120 C170 150 300 74 480 98 C660 122 760 140 930 100 C1050 72 1140 82 1200 104 V230 H0Z"/>
-    <path fill="#5DB2C9" d="M0 154 Q150 136 300 154 T600 154 T900 154 T1200 154 V230 H0Z"/>
-    <path fill="#2D90B5" d="M0 186 Q150 170 300 186 T600 186 T900 186 T1200 186 V230 H0Z"/>
-    <path fill="#17475A" d="M0 214 Q150 202 300 214 T600 214 T900 214 T1200 214 V230 H0Z"/>
-  </svg>
-  <img class="ship" src="../ships/baghlah.webp" alt="">
+  <svg class="arch" viewBox="0 0 404 820" preserveAspectRatio="none"><path d="M0 820V236Q0 104 202 0Q404 104 404 236V820Z" fill="#4B3623"/><path d="M14 820V240Q14 116 202 16Q390 116 390 240V820" fill="none" stroke="#C8891E" stroke-width="2.5" stroke-dasharray="1 8" stroke-linecap="round"/></svg>
+  <svg class="sea" viewBox="0 0 1200 74"><path fill="#68B4D0" d="M0 20 Q50 2 100 20 T200 20 T300 20 T400 20 T500 20 T600 20 T700 20 T800 20 T900 20 T1000 20 T1100 20 T1200 20 V74 H0Z"/><path fill="#2D90B5" d="M0 40 Q75 24 150 40 T300 40 T450 40 T600 40 T750 40 T900 40 T1050 40 T1200 40 V74 H0Z"/><path fill="#17475A" d="M0 62 Q100 48 200 62 T400 62 T600 62 T800 62 T1000 62 T1200 62 V74 H0Z"/></svg>
   <div class="copy">
     <div class="brand"><img src="../icon-512.png" alt="">My Deen</div>
-    <h1>Never miss <em>a day</em></h1>
+    <h1>Every Namaz, <em>in one tap</em></h1>
     <p>Namaz tracker, prayer times, Qaza and Amal Points. Build a fleet and set sail.</p>
   </div>
   <div class="device"><img src="../screens/01-namaz.webp" alt=""></div>
+  <svg class="mascot" viewBox="0 0 100 100"><line x1="48" y1="14" x2="48" y2="60" stroke="#6E4524" stroke-width="4.5" stroke-linecap="round"/><rect x="30" y="10" width="16" height="10" rx="5" fill="#C8891E"/><path d="M53 18 Q84 36 78 54 Q66 58 53 56 Z" fill="#FFFBF3" stroke="#E6D6B8" stroke-width="2.5" stroke-linejoin="round"/><path d="M8 60 L92 60 Q90 94 50 94 Q10 94 8 60 Z" fill="#8A5A33"/><rect x="5" y="55" width="90" height="10" rx="5" fill="#6E4524"/><ellipse cx="39" cy="74" rx="4.95" ry="6.05" fill="#fff"/><ellipse cx="39.5" cy="75.5" rx="2.5" ry="3.25" fill="#3B2A1C"/><circle cx="40.6" cy="73.6" r="1.2" fill="#fff"/><ellipse cx="61" cy="74" rx="4.95" ry="6.05" fill="#fff"/><ellipse cx="61.5" cy="75.5" rx="2.5" ry="3.25" fill="#3B2A1C"/><circle cx="62.6" cy="73.6" r="1.2" fill="#fff"/><path d="M44 81 Q50 82 56 81 Q55.5 88 50 88 Q44.5 88 44 81 Z" fill="#FFFBF3"/><ellipse cx="28" cy="82" rx="4" ry="2.5" fill="#F29C8C"/><ellipse cx="72" cy="82" rx="4" ry="2.5" fill="#F29C8C"/></svg>
+  <p class="speech">Ma sha Allah!</p>
 </body>
 </html>

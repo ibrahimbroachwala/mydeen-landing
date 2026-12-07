@@ -27,15 +27,15 @@ TEMPLATE = """<!DOCTYPE html>
 <meta name="description" content="{title} for My Deen: Namaz and Amal Tracker by tappStudio.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="{site}/{slug}/">
-<meta name="theme-color" content="#F3E9D7">
+<meta name="theme-color" content="#FFFBF3">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="/assets/favicon-48.png" sizes="48x48">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/legal.css?v=2">
+<link rel="stylesheet" href="/assets/legal.css?v=3">
 </head>
 <body>
-<header class="bar"><a class="home" href="/"><img src="/assets/icon-192.webp?v=2" alt="" width="36" height="36">My Deen</a><nav><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/">Support</a></nav></header>
+<header class="bar"><a class="home" href="/"><img src="/assets/icon-192.webp?v=3" alt="" width="36" height="36">My Deen</a><nav><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/">Support</a></nav></header>
 <main class="doc">
 {body}
 </main>
