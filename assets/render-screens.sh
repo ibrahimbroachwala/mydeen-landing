@@ -10,7 +10,7 @@ CHROME="${CHROME:-/Applications/Google Chrome.app/Contents/MacOS/Google Chrome}"
 TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
 mkdir -p "$HERE/screens"
 
-for name in 01-namaz 02-sail; do
+for name in 01-namaz 03-widgets 04-sail 09-qibla; do
   # Same panel, with everything but the phone screen hidden and the phone at 0,0.
   sed "s#<head>#<head><base href=\"file://$SRC/\">#" "$SRC/$name.html" \
     | sed "s#</head>#<style>body{background:transparent!important;margin:0!important}body::before,body::after,.caption,.float,.lift,.bg-art,.mascot,.speech,.focus-fade,.bg-layer,.arch,.lantern,.crescent,.k8,.phone.back{display:none!important}.stage{transform:none!important;inset:0!important}.phone:not(.back){position:absolute!important;left:0!important;top:0!important;padding:0!important;background:none!important;box-shadow:none!important;border-radius:0!important}.phone::before,.phone::after{display:none!important}.screen{border-radius:0!important}</style></head>#" \

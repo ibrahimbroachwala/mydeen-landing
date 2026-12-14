@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>My Deen: Namaz Tracker, Prayer Times, Qaza and Amal Points</title>
-<meta name="description" content="My Deen is a Namaz and Amal tracker. Log every Namaz in one tap, see prayer times, make up Qaza, earn Amal Points, build a fleet of ships and set sail. Free on iPhone and Android.">
+<meta name="description" content="My Deen is a Namaz and Amal tracker. Log every Namaz in one tap, see prayer times, find the Qibla, add home screen widgets, make up Qaza, earn Amal Points and badges, and build a fleet of ships. Free on iPhone and Android.">
 <link rel="canonical" href="https://mydeen.tappstudio.in/">
 <meta name="theme-color" content="#FFFBF3">
 <meta name="color-scheme" content="light">
@@ -33,11 +33,11 @@
   "name": "My Deen: Namaz & Amal Tracker",
   "alternateName": "My Deen",
   "url": "https://mydeen.tappstudio.in/",
-  "description": "A Namaz tracker and Amal (habit) tracker with prayer times, a Qaza list, streaks, a Hijri calendar and Amal Points to spend on ships, sail to your islands and climb the weekly leaderboard.",
+  "description": "A Namaz tracker and Amal (habit) tracker with prayer times, a Qibla compass, home screen widgets, a Qaza list, streaks, badges, a Hijri calendar and Amal Points to spend on ships, sail to your islands and climb the weekly leaderboard.",
   "applicationCategory": "LifestyleApplication",
   "operatingSystem": "iOS, Android",
   "image": "https://mydeen.tappstudio.in/assets/og.png?v=3",
-  "screenshot": "https://mydeen.tappstudio.in/assets/shots/01-namaz.webp",
+  "screenshot": "https://mydeen.tappstudio.in/assets/shots/01-namaz.webp?v=4",
   "installUrl": ["https://apps.apple.com/app/id6739484125", "https://play.google.com/store/apps/details?id=in.tappstudio.mydeen"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "publisher": { "@type": "Organization", "name": "tappStudio", "url": "https://tappstudio.in" }
@@ -98,7 +98,7 @@ section { padding: clamp(68px, 9vw, 112px) 0; position: relative; background-col
 .nav { display: flex; gap: 2px; }
 .nav a { color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 700; padding: 6px 12px; border-radius: 12px; border: 2px solid transparent; }
 .nav a:hover { background: var(--sand); border-color: var(--line); }
-@media (max-width: 940px) { .nav { display: none; } }
+@media (max-width: 960px) { .nav { display: none; } }
 
 /* Hero: the walnut panel, with the mihrab arch behind the phone */
 .hero { --bg: var(--ink); --hd: var(--shell); --girih: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2256%22%20height%3D%2256%22%20viewBox%3D%220%200%2056%2056%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFBF3%22%20stroke-opacity%3D%220.08%22%20stroke-width%3D%221.3%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22/%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22%20transform%3D%22rotate%2845%2028%2028%29%22/%3E%3Cpath%20d%3D%22M0%200L17%2017M56%200L39%2017M0%2056L17%2039M56%2056L39%2039%22/%3E%3Cpath%20d%3D%22M28%200V12.4M28%2056V43.6M0%2028H12.4M56%2028H43.6%22/%3E%3C/g%3E%3C/svg%3E"); padding: 28px 0 0; overflow: hidden; isolation: isolate; color: var(--shell); }
@@ -375,7 +375,7 @@ section { padding: clamp(68px, 9vw, 112px) 0; position: relative; background-col
 .hundred i.pd { background: var(--period); }
 
 /* Gallery: the night panel */
-.gallery { --bg: #12284A; --hd: var(--shell); --girih: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2256%22%20height%3D%2256%22%20viewBox%3D%220%200%2056%2056%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFBF3%22%20stroke-opacity%3D%220.08%22%20stroke-width%3D%221.3%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22/%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22%20transform%3D%22rotate%2845%2028%2028%29%22/%3E%3Cpath%20d%3D%22M0%200L17%2017M56%200L39%2017M0%2056L17%2039M56%2056L39%2039%22/%3E%3Cpath%20d%3D%22M28%200V12.4M28%2056V43.6M0%2028H12.4M56%2028H43.6%22/%3E%3C/g%3E%3C/svg%3E"); }
+.gallery { --bg: var(--sea-deep); --hd: var(--shell); --girih: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2256%22%20height%3D%2256%22%20viewBox%3D%220%200%2056%2056%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFBF3%22%20stroke-opacity%3D%220.08%22%20stroke-width%3D%221.3%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22/%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22%20transform%3D%22rotate%2845%2028%2028%29%22/%3E%3Cpath%20d%3D%22M0%200L17%2017M56%200L39%2017M0%2056L17%2039M56%2056L39%2039%22/%3E%3Cpath%20d%3D%22M28%200V12.4M28%2056V43.6M0%2028H12.4M56%2028H43.6%22/%3E%3C/g%3E%3C/svg%3E"); }
 .shots { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; padding: 8px 16px 22px; margin: 36px -16px 0; scrollbar-width: thin; scrollbar-color: rgba(255, 251, 243, .35) transparent; }
 .shots button { flex: 0 0 auto; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 22px; scroll-snap-align: start; }
 .shots img { width: 230px; max-width: none; height: auto; aspect-ratio: 660 / 1434; border-radius: 20px; border: 2px solid rgba(255, 251, 243, .3); box-shadow: 0 6px 0 #060F1F; transition: transform .2s; }
@@ -389,6 +389,72 @@ section { padding: clamp(68px, 9vw, 112px) 0; position: relative; background-col
 .lightbox .count { position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); color: #fff; font-size: 14px; opacity: .8; }
 @media (max-width: 600px) { .lightbox .lb { grid-template-columns: 1fr; } .lightbox .prev, .lightbox .next { position: fixed; bottom: 8px; } .lightbox .prev { left: 14px; } .lightbox .next { right: 14px; } }
 
+
+/* Qibla: the night panel, with a brass compass that points from a city to the Kaaba */
+.qibla { --bg: #12284A; --hd: var(--shell); --sub: #D9E2F0; --girih: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2256%22%20height%3D%2256%22%20viewBox%3D%220%200%2056%2056%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFBF3%22%20stroke-opacity%3D%220.08%22%20stroke-width%3D%221.3%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22/%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22%20transform%3D%22rotate%2845%2028%2028%29%22/%3E%3Cpath%20d%3D%22M0%200L17%2017M56%200L39%2017M0%2056L17%2039M56%2056L39%2039%22/%3E%3Cpath%20d%3D%22M28%200V12.4M28%2056V43.6M0%2028H12.4M56%2028H43.6%22/%3E%3C/g%3E%3C/svg%3E"); --stk: var(--bright); --stk-lip: #B37A00; color: var(--shell); overflow: hidden; }
+.qibla .ticks li { color: var(--shell); }
+.qibla-shot { justify-self: center; position: relative; padding: 12px 0; }
+.qibla-shot .device { --w: min(300px, 64vw); }
+.qshare { left: calc(var(--w) * -0.26); bottom: 15%; display: flex; align-items: center; gap: 12px; padding: 10px 16px 10px 10px; --r: -4deg; }
+.qshare i { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: #C2362F; color: #fff; box-shadow: 0 3px 0 #8E2621; flex: none; }
+.qshare i svg { width: 20px; height: 20px; }
+.qshare b { display: block; font-size: 15px; line-height: 1.2; }
+.qshare small { font-size: 12px; color: var(--muted); }
+.qcard { margin-top: 30px; display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: center; background: var(--shell); color: var(--ink); border: 2px solid var(--line); border-radius: var(--r); padding: 18px; box-shadow: 0 6px 0 #060F1F; }
+.qcard > * { min-width: 0; }
+.dial { width: 158px; height: 158px; position: relative; flex: none; }
+.dial svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.dial .needle { transform-origin: 80px 80px; transition: transform 1.1s cubic-bezier(.3, 1.5, .5, 1); }
+.dial .kaaba { transform-origin: 80px 80px; transition: transform 1.1s cubic-bezier(.3, 1.5, .5, 1); }
+.qread b { display: block; font-size: 44px; line-height: 1; letter-spacing: -.02em; }
+.qread .to { margin-top: 6px; font-size: 14px; font-weight: 700; color: var(--muted); }
+.qpick { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+.qpick select { font: 800 15px Nunito, sans-serif; color: var(--ink); background: var(--shell); border: 2px solid var(--line); border-radius: 14px; box-shadow: 0 4px 0 var(--lip); padding: 8px 12px; max-width: 100%; cursor: pointer; }
+.qpick .btn { padding: 9px 14px; font-size: 14px; }
+.qnote { grid-column: 1 / -1; font-size: 13px; color: var(--muted); border-top: 2px solid var(--line); padding-top: 12px; }
+@media (max-width: 520px) { .qcard { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; } .qpick { justify-content: center; } .dial { width: 150px; height: 150px; } .qshare { left: calc(var(--w) * -0.14); } }
+
+/* Home screen widgets: the earth panel */
+.widgets { --bg: #8A5A33; --hd: var(--shell); --sub: #F3E9D7; --girih: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2256%22%20height%3D%2256%22%20viewBox%3D%220%200%2056%2056%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFBF3%22%20stroke-opacity%3D%220.08%22%20stroke-width%3D%221.3%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22/%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22%20transform%3D%22rotate%2845%2028%2028%29%22/%3E%3Cpath%20d%3D%22M0%200L17%2017M56%200L39%2017M0%2056L17%2039M56%2056L39%2039%22/%3E%3Cpath%20d%3D%22M28%200V12.4M28%2056V43.6M0%2028H12.4M56%2028H43.6%22/%3E%3C/g%3E%3C/svg%3E"); --stk: var(--shell); --stk-ink: var(--ink); --stk-lip: #4E2F17; color: var(--shell); overflow: hidden; }
+.widgets .wtext { order: 2; }
+@media (max-width: 860px) { .widgets .wtext { order: 0; } }
+.widget-shot { --w: min(290px, 60vw); justify-self: start; position: relative; padding: 12px 0 40px; }
+.widget-shot .device { --w: min(290px, 60vw); }
+.wfloat { position: absolute; z-index: 2; right: calc(var(--w) * -0.42); bottom: 0; width: calc(var(--w) * 0.86); border-radius: 22px; transform: rotate(4deg); box-shadow: 0 7px 0 #3A2412, 0 30px 46px -16px rgba(31, 21, 12, .6); }
+@media (prefers-reduced-motion: no-preference) { .wfloat { animation: hover2 6s ease-in-out infinite; } @keyframes hover2 { 50% { transform: rotate(4deg) translateY(-8px); } } }
+@media (max-width: 860px) { .widget-shot { justify-self: center; } }
+@media (max-width: 520px) { .wfloat { right: calc(var(--w) * -0.14); width: calc(var(--w) * 0.8); bottom: -8px; } .widget-shot { padding-bottom: 110px; } }
+.wlist { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 10px; }
+.wlist li { display: grid; grid-template-columns: 40px 1fr auto; gap: 12px; align-items: center; background: var(--shell); color: var(--ink); border: 2px solid var(--line); border-radius: 18px; box-shadow: 0 4px 0 #4E2F17; padding: 8px 12px 8px 9px; }
+.wlist i { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: var(--c, var(--sea)); color: #fff; box-shadow: 0 3px 0 color-mix(in srgb, var(--c, var(--sea)) 65%, black); }
+.wlist i svg { width: 22px; height: 22px; }
+.wlist b { display: block; font-size: 16px; line-height: 1.25; }
+.wlist small { display: block; font-size: 13.5px; color: var(--muted); line-height: 1.35; }
+.tag { font-size: 12px; font-weight: 800; padding: 1px 10px; border-radius: 999px; background: #DDEBDF; color: #016B50; box-shadow: 0 3px 0 #9CC7AE; white-space: nowrap; }
+.tag.pro { background: var(--bright); color: var(--ink); box-shadow: 0 3px 0 #B37A00; }
+.wnote { margin-top: 18px; font-size: 14px; color: var(--sub); }
+
+/* Badges: the sand panel, with the streak shield climbing its laurels */
+.badges-sec { --girih: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2256%22%20height%3D%2256%22%20viewBox%3D%220%200%2056%2056%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%238A5A33%22%20stroke-opacity%3D%220.09%22%20stroke-width%3D%221.3%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22/%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22%20transform%3D%22rotate%2845%2028%2028%29%22/%3E%3Cpath%20d%3D%22M0%200L17%2017M56%200L39%2017M0%2056L17%2039M56%2056L39%2039%22/%3E%3Cpath%20d%3D%22M28%200V12.4M28%2056V43.6M0%2028H12.4M56%2028H43.6%22/%3E%3C/g%3E%3C/svg%3E"); --stk: #7B5CC4; --stk-ink: #fff; --stk-lip: #563D93; }
+.ladder { margin-top: 40px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; align-items: end; background: var(--shell); border: 2px solid var(--line); border-radius: var(--r); box-shadow: 0 6px 0 var(--lip); padding: 22px 18px 16px; position: relative; }
+.ladder figure { margin: 0; text-align: center; }
+.ladder img { width: 100%; max-width: 132px; height: auto; margin: 0 auto; filter: drop-shadow(0 6px 6px rgba(31, 21, 12, .18)); }
+.ladder figure:nth-child(1) img { max-width: 92px; } .ladder figure:nth-child(2) img { max-width: 100px; } .ladder figure:nth-child(3) img { max-width: 108px; }
+.ladder figure:nth-child(4) img { max-width: 116px; } .ladder figure:nth-child(5) img { max-width: 124px; }
+.ladder figcaption { margin-top: 6px; font-size: 13px; font-weight: 800; line-height: 1.3; }
+.ladder figcaption span { display: block; font-weight: 600; color: var(--muted); }
+.ladder .speech { position: absolute; right: 18px; top: -26px; transform: rotate(3deg); }
+.ladder .speech::before { display: none; }
+@media (max-width: 760px) { .ladder { grid-template-columns: repeat(3, 1fr); row-gap: 18px; } .ladder figure img { max-width: 104px !important; } }
+.fams { margin-top: 26px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+@media (max-width: 860px) { .fams { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .fams { grid-template-columns: minmax(0, 1fr); } }
+.fam { display: flex; align-items: center; gap: 14px; background: var(--shell); border: 2px solid var(--line); border-radius: 20px; box-shadow: var(--card); padding: 10px 16px 10px 10px; min-width: 0; }
+.fam img { width: 72px; height: 72px; flex: none; }
+.fam b { display: block; font-size: 17px; line-height: 1.25; }
+.fam small { display: block; font-size: 14px; color: var(--muted); line-height: 1.35; }
+.fam .bar { display: block; height: 10px; margin-top: 8px; border-radius: 6px; background: var(--ivory); overflow: hidden; }
+.fam .bar::after { content: ""; display: block; height: 100%; width: var(--p); border-radius: 6px; background: var(--c); }
 
 /* PRO: the gold-on-dark panel */
 .pro { --girih: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2256%22%20height%3D%2256%22%20viewBox%3D%220%200%2056%2056%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%238A5A33%22%20stroke-opacity%3D%220.09%22%20stroke-width%3D%221.3%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22/%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%2222%22%20transform%3D%22rotate%2845%2028%2028%29%22/%3E%3Cpath%20d%3D%22M0%200L17%2017M56%200L39%2017M0%2056L17%2039M56%2056L39%2039%22/%3E%3Cpath%20d%3D%22M28%200V12.4M28%2056V43.6M0%2028H12.4M56%2028H43.6%22/%3E%3C/g%3E%3C/svg%3E"); }
@@ -469,7 +535,7 @@ footer .brand img { width: 32px; height: 32px; border-radius: 9px; }
   <div class="wrap">
     <a class="logo" href="/" aria-label="My Deen home"><img src="/assets/icon-192.webp?v=3" alt="" width="36" height="36">My Deen</a>
     <nav class="nav" aria-label="Sections">
-      <a href="#namaz">Namaz</a><a href="#sail">Set sail</a><a href="#shipyard">Shipyard</a><a href="#leaderboard">Leaderboard</a><a href="#features">Features</a><a href="#pro">PRO</a><a href="#faq">FAQ</a>
+      <a href="#namaz">Namaz</a><a href="#qibla">Qibla</a><a href="#widgets">Widgets</a><a href="#shipyard">Shipyard</a><a href="#badges">Badges</a><a href="#pro">PRO</a><a href="#faq">FAQ</a>
     </nav>
     <a class="btn btn-primary get" href="#get">Get the app</a>
   </div>
@@ -499,7 +565,7 @@ footer .brand img { width: 32px; height: 32px; border-radius: 9px; }
       <div class="arch" aria-hidden="true"><svg viewBox="0 0 404 820" preserveAspectRatio="none"><path d="M0 820V236Q0 104 202 0Q404 104 404 236V820Z" fill="#4B3623"/><path d="M14 820V240Q14 116 202 16Q390 116 390 240V820" fill="none" stroke="#C8891E" stroke-width="2.5" stroke-dasharray="1 8" stroke-linecap="round"/></svg></div>
       <i class="k8" style="left:-34px;top:96px;--s:24px" aria-hidden="true"></i><i class="k8" style="right:-26px;top:200px;--s:16px" aria-hidden="true"></i>
       <div class="device">
-        <img src="/assets/screens/01-namaz.webp?v=3" alt="My Deen home screen with today's prayer times and the five Namaz" width="628" height="1376" fetchpriority="high">
+        <img src="/assets/screens/01-namaz.webp?v=4" alt="My Deen home screen with today's prayer times and the five Namaz" width="628" height="1376" fetchpriority="high">
         <div class="pop-card checkin" aria-label="Check in Zuhr: Ada earns 2 Amal Points, Imamat 4, Qaza 1">
           <div class="it on"><span class="b"><svg aria-hidden="true"><use href="#check"/></svg></span>Ada<span class="p"><svg class="coin" aria-hidden="true"><use href="#coin"/></svg>+2</span></div>
           <div class="it"><span class="b"><img src="/assets/qibla.svg" alt=""></span>Imamat<span class="p"><svg class="coin" aria-hidden="true"><use href="#coin"/></svg>+4</span></div>
@@ -578,13 +644,84 @@ footer .brand img { width: 32px; height: 32px; border-radius: 9px; }
     </div>
     <div class="sail-shot">
       <div class="device">
-        <img src="/assets/screens/02-sail.webp?v=3" alt="Set sail: the ship docked at the Quran Tilawat island, ready to check in" width="628" height="1376" loading="lazy">
+        <img src="/assets/screens/04-sail.webp?v=4" alt="Set sail: the ship docked at the Quran Tilawat island, ready to check in" width="628" height="1376" loading="lazy">
         <div class="pop-card earned" aria-label="Quran Tilawat: plus 1 Amal Point">
           <i class="k8" style="left:-14px;top:-14px;--s:22px" aria-hidden="true"></i><i class="k8" style="right:-10px;bottom:-10px;--s:16px" aria-hidden="true"></i><div class="lb">Quran Tilawat</div>
           <div class="pt"><svg class="coin" aria-hidden="true"><use href="#coin"/></svg>+1</div>
           <div class="s">Amal Points</div>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="qibla girih" id="qibla" aria-labelledby="qibla-title">
+  <div class="wrap two">
+    <div>
+      <span class="eyebrow">Qibla compass</span>
+      <h2 id="qibla-title">Face the Qibla <em>wherever you are</em></h2>
+      <p class="lede">A brass ship's compass points to the Kaaba from wherever you are, with the distance to Makkah. Turn until the Kaaba on the rim reaches the top, and you are facing the Qibla.</p>
+      <ul class="ticks">
+        <li>Degrees from true north, so it works even on a phone without a compass.</li>
+        <li>It tells you which way to turn and by how much, and gives a small buzz when you face the Qibla.</li>
+        <li>Share your Qibla as a picture to send to family.</li>
+        <li>Open it from the compass on your Namaz card, or from Profile.</li>
+      </ul>
+      <div class="qcard" id="qcard">
+        <div class="dial" aria-hidden="true">
+          <svg viewBox="0 0 160 160">
+            <circle cx="80" cy="80" r="78" fill="#9A5F0C"/><circle cx="80" cy="76" r="76" fill="#E0A640"/><circle cx="80" cy="76" r="66" fill="#FFFBF3" stroke="#C8891E" stroke-width="2"/>
+            <g id="dial-ticks" stroke="#B88552" stroke-linecap="round"></g>
+            <text x="80" y="29" text-anchor="middle" font-size="13" font-weight="800" fill="#C2362F" font-family="Nunito, sans-serif">N</text>
+            <text x="131" y="81" text-anchor="middle" font-size="11" font-weight="800" fill="#65543F" font-family="Nunito, sans-serif">E</text>
+            <text x="80" y="132" text-anchor="middle" font-size="11" font-weight="800" fill="#65543F" font-family="Nunito, sans-serif">S</text>
+            <text x="29" y="81" text-anchor="middle" font-size="11" font-weight="800" fill="#65543F" font-family="Nunito, sans-serif">W</text>
+            <g class="needle" id="needle"><path d="M80 24 L88 78 L80 86 L72 78Z" fill="#C8891E"/><path d="M80 24 L80 86 L72 78Z" fill="#9A5F0C"/><path d="M80 128 L86 82 L80 76 L74 82Z" fill="#B8A88E"/><circle cx="80" cy="80" r="6" fill="#3B2A1C"/><circle cx="80" cy="80" r="2.4" fill="#FFB302"/></g>
+            <g class="kaaba" id="kaaba"><rect x="72" y="-6" width="16" height="16" rx="2.5" fill="#1F150C" stroke="#FFB302" stroke-width="2"/><rect x="72" y="-1" width="16" height="2.6" fill="#FFB302"/></g>
+          </svg>
+        </div>
+        <div class="qread">
+          <b id="q-deg">280&deg;</b>
+          <p class="to" id="q-to">From Mumbai &middot; 3,452 km to Makkah</p>
+          <div class="qpick">
+            <label class="sr" for="q-city">Pick a city</label>
+            <select id="q-city"></select>
+            <button class="btn btn-ghost" type="button" id="q-here">Use my location</button>
+          </div>
+        </div>
+        <p class="qnote" id="q-note">Try it: pick a city to see its Qibla, in degrees from true north. Your location stays in your browser.</p>
+      </div>
+    </div>
+    <div class="qibla-shot">
+      <div class="device">
+        <img src="/assets/screens/09-qibla.webp?v=4" alt="The Qibla screen: a brass compass with the Kaaba on its rim, 280 degrees, facing the Qibla from Mumbai" width="628" height="1376" loading="lazy">
+        <div class="pop-card qshare"><i><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4" stroke="currentColor" stroke-width="2"/></svg></i><span><b>Share your Qibla</b><small>Send it to family</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="widgets girih" id="widgets" aria-labelledby="widgets-title">
+  <div class="wrap two">
+    <div class="wtext">
+      <span class="eyebrow">Home screen widgets</span>
+      <h2 id="widgets-title">Your home screen <em>knows Namaz</em></h2>
+      <p class="lede">The next Namaz, today's times and the Hijri month, right on your home screen. The Namaz widgets wear the harbour sky for the time of day, from dawn to night.</p>
+      <ul class="wlist">
+        <li style="--c:#2D90B5"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></i><span><b>Namaz times</b><small>The next Namaz, with the rest of the day's times</small></span><span class="tag">Free</span></li>
+        <li style="--c:#17475A"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M12 9v3l2 1.5"/></svg></i><span><b>Next Namaz</b><small>The next Namaz and today's Gregorian and Hijri dates</small></span><span class="tag">Free</span></li>
+        <li style="--c:#12284A"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></i><span><b>Hijri calendar</b><small>This Hijri month with the Gregorian dates, in night or light, small to large</small></span><span class="tag">Free</span></li>
+        <li style="--c:#65543F"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="11" width="12" height="10" rx="2"/><path d="M8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></svg></i><span><b>Lock Screen</b><small>The next Namaz under the clock, on iPhone</small></span><span class="tag">Free</span></li>
+        <li style="--c:#8A5A33"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4 4 10-10"/></svg></i><span><b>Namaz check-in</b><small>Tick off the five Namaz right from your home screen</small></span><span class="tag pro">PRO</span></li>
+        <li style="--c:#9A5F0C"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7l2 2 4-4M4 16l2 2 4-4M14 7h6M14 16h6"/></svg></i><span><b>Daily check-in</b><small>Your Namaz and today's Amal, ticked without opening the app</small></span><span class="tag pro">PRO</span></li>
+      </ul>
+      <p class="wnote">Add one from Profile, then Home screen widgets. The check-in widgets need iOS 17 or later on iPhone.</p>
+    </div>
+    <div class="widget-shot">
+      <div class="device">
+        <img src="/assets/screens/03-widgets.webp?v=4" alt="A home screen with My Deen widgets: Namaz check-in, the Hijri calendar, the next Namaz and a small Hijri calendar" width="628" height="1376" loading="lazy">
+      </div>
+      <img class="wfloat" src="/assets/widgets/checkin-large.webp?v=4" alt="The Daily check-in widget: the five Namaz ticked, with today's Amal and their times" width="520" height="562" loading="lazy">
     </div>
   </div>
 </section>
@@ -658,6 +795,31 @@ footer .brand img { width: 32px; height: 32px; border-radius: 9px; }
   </div>
 </section>
 
+<section class="badges-sec girih" id="badges" aria-labelledby="badges-title">
+  <div class="wrap">
+    <span class="eyebrow">Achievements</span>
+    <h2 id="badges-title">Earn badges <em>as you grow</em></h2>
+    <p class="lede">Shields for your streaks, Namaz in jamaat, Amal check-ins, new Amal and the ships you own. Each one climbs from bronze laurels to silver, gold and diamond. Claim it when you get there.</p>
+    <div class="ladder" aria-label="The Amal streak badge at six of its levels">
+      <p class="speech gold" aria-hidden="true">Mubarak!</p>
+      <figure><img src="/assets/badges/streak-10.webp" alt="" width="220" height="220" loading="lazy"><figcaption>10 days<span>Bronze</span></figcaption></figure>
+      <figure><img src="/assets/badges/streak-50.webp" alt="" width="220" height="220" loading="lazy"><figcaption>50 days<span>Silver</span></figcaption></figure>
+      <figure><img src="/assets/badges/streak-100.webp" alt="" width="220" height="220" loading="lazy"><figcaption>100 days<span>Gold</span></figcaption></figure>
+      <figure><img src="/assets/badges/streak-500.webp" alt="" width="220" height="220" loading="lazy"><figcaption>500 days<span>Gold and sparkles</span></figcaption></figure>
+      <figure><img src="/assets/badges/streak-1000.webp" alt="" width="220" height="220" loading="lazy"><figcaption>1,000 days<span>Gold and rays</span></figcaption></figure>
+      <figure><img src="/assets/badges/streak-10000.webp" alt="" width="220" height="220" loading="lazy"><figcaption>10,000 days<span>Diamond</span></figcaption></figure>
+    </div>
+    <div class="fams">
+      <div class="fam" style="--c:#2A9D63;--p:38%"><img src="/assets/badges/all_namaz_imamat-100.webp" alt="" width="220" height="220" loading="lazy"><span><b>Imamat Namaz</b><small>Pray 10 to 10,000 Namaz in jamaat</small><span class="bar"></span></span></div>
+      <div class="fam" style="--c:#7B5CC4;--p:85%"><img src="/assets/badges/sunnat_ada-500.webp" alt="" width="220" height="220" loading="lazy"><span><b>Amal check-ins</b><small>Check in 10 to 10,000 Amal</small><span class="bar"></span></span></div>
+      <div class="fam" style="--c:#1F7A8A;--p:100%"><img src="/assets/badges/streak-50.webp" alt="" width="220" height="220" loading="lazy"><span><b>Amal streak</b><small>Keep a streak from 10 to 10,000 days</small><span class="bar"></span></span></div>
+      <div class="fam" style="--c:#D9506F;--p:100%"><img src="/assets/badges/create_amal-10.webp" alt="" width="220" height="220" loading="lazy"><span><b>New Amal</b><small>Create 3, 5 and then 10 Amal</small><span class="bar"></span></span></div>
+      <div class="fam" style="--c:#2D90B5;--p:57%"><img src="/assets/badges/ships_owned-28.webp" alt="" width="220" height="220" loading="lazy"><span><b>Fleet</b><small>Own 3, 7, 14, 21 and all 28 ships</small><span class="bar"></span></span></div>
+      <div class="fam" style="--c:#5A3B22;--p:0%"><img src="/assets/badges/pro_user.webp" alt="" width="220" height="220" loading="lazy"><span><b>PRO member</b><small>A crown for My Deen PRO</small><span class="bar"></span></span></div>
+    </div>
+  </div>
+</section>
+
 <section class="features girih" id="features" aria-labelledby="feat-title">
   <div class="wrap">
     <span class="eyebrow">Everything else</span>
@@ -683,8 +845,8 @@ footer .brand img { width: 32px; height: 32px; border-radius: 9px; }
       <article class="feat wide">
         <div>
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 4 5 5 5 10a5 5 0 0 1-10 0c0-3 2-4 2-7 2 1 3 3 3 5"/></svg></div>
-          <h3>Streaks, 100 days and badges</h3>
-          <p>Your current and longest streak for every Namaz and Amal, your last 100 days at a glance, weekly, monthly and yearly history, and badges for streaks and Imamat.</p>
+          <h3>Streaks and your last 100 days</h3>
+          <p>Your current and longest streak for every Namaz and Amal, your last 100 days at a glance, and your weekly, monthly and yearly history in Hijri or Gregorian months.</p>
         </div>
         <div class="hundred" id="hundred" aria-hidden="true"></div>
       </article>
@@ -732,6 +894,7 @@ footer .brand img { width: 32px; height: 32px; border-radius: 9px; }
         <h2 id="pro-title">Unlock the <em>whole fleet</em></h2>
         <p class="lede">My Deen is free with up to 3 Amal and 21 ships. PRO adds:</p>
         <ul class="pro-list">
+          <li>Namaz check-in and Daily check-in widgets</li>
           <li>Unlimited Amal</li>
           <li>Your full yearly history for every Amal</li>
           <li>7 PRO ships, from the Felucca to the Safina</li>
@@ -755,11 +918,13 @@ footer .brand img { width: 32px; height: 32px; border-radius: 9px; }
     <h2 id="faq-title">Questions, <em>answered</em></h2>
   </div>
   <div class="wrap qa">
-    <details><summary>Is My Deen free?</summary><p>Yes. Namaz check-ins, prayer times, the Qaza list, streaks, the Hijri calendar, up to 3 Amal and 21 ships are free. PRO adds unlimited Amal, your full yearly history, 7 PRO ships and PRO paints.</p></details>
+    <details><summary>Is My Deen free?</summary><p>Yes. Namaz check-ins, prayer times, the Qaza list, streaks, the Hijri calendar, the Qibla compass, the Namaz and calendar widgets, badges, up to 3 Amal and 21 ships are free, with no ads. PRO adds the check-in widgets, unlimited Amal, your full yearly history, 7 PRO ships and PRO paints.</p></details>
     <details><summary>Do I need an account?</summary><p>Yes. Sign in with Google, or with Apple on iPhone. Your check-ins are saved with your account, so they follow you to a new phone.</p></details>
     <details><summary>Does it work offline?</summary><p>Yes. Check-ins save on your phone when you have no signal and sync when you are back online. Prayer times need a connection to update.</p></details>
     <details><summary>How do Amal Points work?</summary><p>Every Namaz earns points: Imamat 4, Ada 2 and Qaza 1. Namaz is never capped. Your own Amal earn points too, up to 10 a day. Spend them on ships, paints, sails and flags in the Shipyard.</p></details>
     <details><summary>Who can see me on the leaderboard?</summary><p>Other My Deen users see your chosen name, your ship and your Amal Points. They never see which deeds you did or your email. You can change your name or hide yourself any time from the leaderboard.</p></details>
+    <details><summary>How does the Qibla compass work?</summary><p>It uses your approximate location, only while you use the app, to work out the Qibla in degrees from true north and the distance to Makkah. Lay your phone flat and turn until the Kaaba on the rim reaches the top. If it asks, move your phone in a figure 8, away from metal and magnetic cases, to calibrate the compass.</p></details>
+    <details><summary>How do I add a widget?</summary><p>In My Deen, open Profile, then Home screen widgets, and pick one. On Android, tap Add widget. On iPhone, follow the short steps shown. The check-in widgets are part of PRO and need iOS 17 or later on iPhone.</p></details>
     <details><summary>Which Hijri calendar does it use?</summary><p>You choose: Misri or Umm al-Qura. Pick the one your local masjid uses in your profile.</p></details>
     <details><summary>I bought PRO. How do I restore it?</summary><p>Sign in to My Deen with the same account, then tap Restore Purchases on the PRO screen.</p></details>
     <details><summary>How do I delete my data?</summary><p>Go to Profile, then Delete Account, in the app. For anything that button does not remove, see <a href="/support/#data-deletion">Support and data deletion</a> or email <a href="mailto:tappstudio.in@gmail.com">tappstudio.in@gmail.com</a>.</p></details>
@@ -888,6 +1053,40 @@ footer .brand img { width: 32px; height: 32px; border-radius: 9px; }
   document.getElementById("strip-reset").addEventListener("click", function () { prayers.forEach(function (b) { b.dataset.s = "none"; }); sync(); });
   sync();
 
+  /* Qibla demo: the great-circle bearing and distance from a city to the Kaaba. */
+  var KAABA = [21.4225, 39.8262], CITIES = [["Mumbai", 19.076, 72.8777], ["Karachi", 24.8607, 67.0011], ["Dhaka", 23.8103, 90.4125], ["Dubai", 25.2048, 55.2708],
+    ["Cairo", 30.0444, 31.2357], ["Nairobi", -1.2921, 36.8219], ["London", 51.5072, -0.1276], ["Toronto", 43.6532, -79.3832], ["New York", 40.7128, -74.006],
+    ["Houston", 29.7604, -95.3698], ["Jakarta", -6.2088, 106.8456], ["Sydney", -33.8688, 151.2093]];
+  var rad = Math.PI / 180, ticks = "";
+  for (var t = 0; t < 360; t += 10) ticks += '<line x1="80" y1="' + (t % 90 ? 15 : 13) + '" x2="80" y2="' + (t % 30 ? 19 : 22) + '" stroke-width="' + (t % 30 ? 1.2 : 2) + '" transform="rotate(' + t + ' 80 76)"/>';
+  document.getElementById("dial-ticks").innerHTML = ticks;
+  function qibla(lat, lon) {
+    var p1 = lat * rad, p2 = KAABA[0] * rad, dl = (KAABA[1] - lon) * rad;
+    var brg = (Math.atan2(Math.sin(dl) * Math.cos(p2), Math.cos(p1) * Math.sin(p2) - Math.sin(p1) * Math.cos(p2) * Math.cos(dl)) / rad + 360) % 360;
+    var h = Math.pow(Math.sin((p2 - p1) / 2), 2) + Math.cos(p1) * Math.cos(p2) * Math.pow(Math.sin(dl / 2), 2);
+    return [brg, 12742 * Math.asin(Math.sqrt(h))];
+  }
+  var qSel = document.getElementById("q-city"), qDeg = document.getElementById("q-deg"), qTo = document.getElementById("q-to"), qNote = document.getElementById("q-note");
+  var turn = 0;
+  function showQibla(name, lat, lon) {
+    var r = qibla(lat, lon), deg = Math.round(r[0]) % 360;
+    turn += ((deg - turn) % 360 + 540) % 360 - 180;
+    document.getElementById("needle").style.transform = document.getElementById("kaaba").style.transform = "rotate(" + turn + "deg)";
+    qDeg.textContent = deg + "\u00b0";
+    qTo.textContent = r[1] < 1 ? "You're at the Kaaba" : "From " + name + " \u00b7 " + Math.round(r[1]).toLocaleString("en") + " km to Makkah";
+  }
+  qSel.innerHTML = CITIES.map(function (c, i) { return '<option value="' + i + '">' + c[0] + "</option>"; }).join("");
+  qSel.addEventListener("change", function () { var c = CITIES[+qSel.value]; if (c) showQibla(c[0], c[1], c[2]); });
+  document.getElementById("q-here").addEventListener("click", function () {
+    if (!navigator.geolocation) { qNote.textContent = "This browser can't share your location. Pick a city instead."; return; }
+    qNote.textContent = "Finding where you are\u2026";
+    navigator.geolocation.getCurrentPosition(function (pos) {
+      showQibla("where you are", pos.coords.latitude, pos.coords.longitude);
+      qNote.textContent = "Your Qibla in degrees from true north. Your location stays in your browser.";
+    }, function () { qNote.textContent = "Couldn't find where you are. Pick a city instead."; }, { maximumAge: 600000, timeout: 10000 });
+  });
+  showQibla("Mumbai", CITIES[0][1], CITIES[0][2]);
+
   /* Fleet rail (a selection of the 28; costs in Amal Points, from the app). */
   var FLEET = [["rowing_boat", "Rowing boat", 0], ["hori", "Hori canoe", 20], ["felucca", "Felucca", 60, 1], ["fishing_boat", "Fishing boat", 90],
     ["mashua", "Mashua", 160], ["kettuvallam", "Kettuvallam", 200, 1], ["mtepe", "Mtepe", 250], ["sambuk", "Sambuk", 360], ["dhangi", "Dhangi", 420, 1],
@@ -1015,18 +1214,18 @@ footer .brand img { width: 32px; height: 32px; border-radius: 9px; }
   document.getElementById("hundred").innerHTML = hd;
 
   /* Gallery + lightbox */
-  var SHOTS = [["01-namaz", "Every Namaz, in one tap"], ["02-sail", "Your deeds set the sail"], ["03-streaks", "Streaks that keep you going"],
-    ["04-leaderboard", "Top the weekly board"], ["05-shipyard", "Build your own fleet"], ["06-amal", "Any good deed, your way"],
-    ["07-salaat", "Salaat times, wherever you are"], ["08-pending", "Missed one? Make it up"], ["09-calendar", "Your masjid's Hijri dates"], ["10-pro", "Unlock the whole fleet"]];
+  var SHOTS = [["01-namaz", "Every Namaz, in one tap"], ["02-streaks", "Streaks that keep you going"], ["03-widgets", "Check in from your home screen"],
+    ["04-sail", "Your deeds set the sail"], ["05-shipyard", "Build your own fleet"], ["06-salaat", "Salaat times, wherever you are"],
+    ["07-amal", "Any good deed, your way"], ["08-pending", "Missed one? Make it up"], ["09-qibla", "Face the Qibla wherever you are"], ["10-pro", "Unlock the whole fleet"]];
   var shotsEl = document.getElementById("shots");
   shotsEl.innerHTML = SHOTS.map(function (s, i) {
-    return '<button type="button" data-i="' + i + '" aria-label="Open screenshot: ' + s[1] + '"><img src="/assets/shots/' + s[0] + '.webp?v=3" alt="' + s[1] + '" width="660" height="1434" loading="lazy" decoding="async"></button>';
+    return '<button type="button" data-i="' + i + '" aria-label="Open screenshot: ' + s[1] + '"><img src="/assets/shots/' + s[0] + '.webp?v=4" alt="' + s[1] + '" width="660" height="1434" loading="lazy" decoding="async"></button>';
   }).join("");
   railNav("shots", "shots-prev", "shots-next");
   var lb = document.getElementById("lightbox"), lbImg = document.getElementById("lb-img"), lbCount = document.getElementById("lb-count"), cur = 0, opener = null;
   function show(i) {
     cur = (i + SHOTS.length) % SHOTS.length;
-    lbImg.src = "/assets/shots/" + SHOTS[cur][0] + ".webp?v=3"; lbImg.alt = SHOTS[cur][1];
+    lbImg.src = "/assets/shots/" + SHOTS[cur][0] + ".webp?v=4"; lbImg.alt = SHOTS[cur][1];
     lbCount.textContent = (cur + 1) + " / " + SHOTS.length;
   }
   shotsEl.addEventListener("click", function (e) {
